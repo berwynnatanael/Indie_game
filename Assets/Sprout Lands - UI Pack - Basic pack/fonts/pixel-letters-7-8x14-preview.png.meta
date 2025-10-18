@@ -1,0 +1,2213 @@
+fileFormatVersion: 2
+guid: 055e75e0dd497044e884ac6d0d0530f8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4474278572059040451
+    second: pixel-letters-7-8x14-preview_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 362
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35674e285b28e1c0800000000000000
+      internalID: -4474278572059040451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_1
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 362
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d5baf1a275a7404c916178ff000f909
+      internalID: -42699658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_2
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 362
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d83d62df964742e40a0cfe8fc1dc9225
+      internalID: -630072324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_3
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 362
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bb7d4c60a3462641ab39425119d3c00
+      internalID: 960501738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_4
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 362
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7d317f681ce04a4aaac18dc6f482b64
+      internalID: -557509920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_5
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 362
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0749cce3bb45ec4084389bcbf7f56ad
+      internalID: 256705383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_6
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 362
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f28a6a2034677f4384b208984670854
+      internalID: -945393532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_7
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 362
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b473207440a93504b86f5076f4765c90
+      internalID: -558755397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_8
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 362
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7290fde7959b5244bb51abf7e90dc82a
+      internalID: 862594579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_9
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 362
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b779d1a097357a43aba2450280ee5ff
+      internalID: 1655214094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_10
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 362
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18df1057f2a0a4242af13bb7dbf445a5
+      internalID: -2031370619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_11
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 362
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 320424111e7af384bad5e29a00dc8af4
+      internalID: -376515199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_12
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 362
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b58a8cc86b3f4854f98d0db8562a36a0
+      internalID: -735448985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_13
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 302
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db39ef907bf89174892a3096236dcd56
+      internalID: 12660932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_14
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 302
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca2eee3133f0cf041b9bc43f6819806b
+      internalID: 1909493836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_15
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 302
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 043587abd4e3b124a92f4cc10266605c
+      internalID: -1027866185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_16
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 302
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbc577368d31ec54d906f00e2bd246c2
+      internalID: 1928732664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_17
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 302
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a3b3eac62d445d479cbb92961746114
+      internalID: 888743470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_18
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 302
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1093d8cdf9847d4ea62b1e32c5d5c01
+      internalID: 774740885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_19
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 302
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f90e928b7c5ed774f9030c3c3ed4d87b
+      internalID: -1173904004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_20
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 302
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9e408ed31dc39b49b27d8efebc71a35
+      internalID: 1582395644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_21
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 302
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5a70b2af13743d41a9249047b8c9c29
+      internalID: -376092620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_22
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 302
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: feb0bc4cd251e82479240b97444c86ca
+      internalID: -2089650199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_23
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 302
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 073c1064eb82ec142a930f60c8f9010b
+      internalID: -981415800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_24
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 302
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b2d4fc7846c59d4aabeb56584b68737
+      internalID: -1447221267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_25
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 302
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a006c5a266dda5c468206ce75411b1af
+      internalID: -393453137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_26
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 242
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a666ceaf4e42752479d3c10aafe3f329
+      internalID: -1773009665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_27
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 242
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9becb245a452bfd4598ebdd61435bbe0
+      internalID: 1900266047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_28
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 242
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cad9dabe62be9034fb2b4d5b3b776aa8
+      internalID: -359585094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_29
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 242
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9df7f8ff5135014e8e02f0ed893b63f
+      internalID: 967317250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_30
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 242
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2d2e3fc480dbbb4b9a3f3f8e84a4732
+      internalID: -1476240781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_31
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 242
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f13824dcd3adee40af1ac340ef3f41b
+      internalID: 273207855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_32
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 242
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e8b60d064cdee64e85ec439eb234edc
+      internalID: -1894983194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_33
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 242
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b8f410ed481df744832113851701d38
+      internalID: 788706924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_34
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 242
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a06bd368da3fc94eaa3d505f291be25
+      internalID: -172431835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_35
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 242
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20ae8d1785a84cf4899e1f20bfdf0f74
+      internalID: -185208543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_36
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 242
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc854fbb50b5b6c41a58ff2b9a63f8f9
+      internalID: -1462831606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_37
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 242
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 012d3e4aa984c7049838cda528656f19
+      internalID: -1884870195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_38
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 242
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb47e5d055efd434cad79e7a7def8dab
+      internalID: -1085106840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_39
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 182
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cca5c26d3604d284f97ae4f81b444d2e
+      internalID: 892727437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_40
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 182
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dcb2f6d636a7c24d9f30b1fabdce558
+      internalID: -2058384080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_41
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 182
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88922ab91b6eac946bfba32e6196a381
+      internalID: 870544513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_42
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 182
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 857281ed66ec84543a5921d8f20fde99
+      internalID: -1817762994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_43
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 182
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 129fe7b39abe615438b9ff98641e19b4
+      internalID: -390722547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_44
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 182
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b992032265bdb524bb6964a9941740d0
+      internalID: -721614657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_45
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 182
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb929e7d4f3921449a8fa1e1600022b9
+      internalID: 187630440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_46
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 182
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bf0e682d5cf5584bbc6e2d14f96bb37
+      internalID: -2067236930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_47
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 182
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15bb0616d1b54b348bf1c6d2a8d18b60
+      internalID: -1450901166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_48
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 182
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb6e44a279a3e414a9489f3cba4730bc
+      internalID: -1631411286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_49
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 182
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08adeb804f2417b4f9c3c27ed6deff98
+      internalID: 1329090258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_50
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 182
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 136c528f73322b74886b86e52fb527f0
+      internalID: 339323312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_51
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 182
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e72f4310bcfc894797eec87b1cbc52c
+      internalID: 1313241015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_52
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 122
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd6190ec5c55e5f43a209991aff7dfc9
+      internalID: -786498809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_53
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 122
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00cce2f6f1568fd4cb27fe34dc5a42f9
+      internalID: 1025306542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_54
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 122
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a74ccd4690c372544bd437907145ee22
+      internalID: -1171702824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_55
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 122
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7919f512e82b97e4d9cf2bb44da3d72a
+      internalID: 526378648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_56
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 122
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83a0465a6876b2a4798856a40c34c250
+      internalID: -1941235107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_57
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 122
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f382b027dc81554bbce0c67614a905e
+      internalID: -709661753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_58
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 122
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64abace4c2ebe1d4f84d2c134c8f2cc3
+      internalID: -2103598219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_59
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 122
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9f36c459e94ef148afde3ff6f637de1
+      internalID: 20905508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_60
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 122
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99b991e6f17e4be4a8e0507426f304a6
+      internalID: 1111848538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_61
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 122
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 374e6aad8340ae641b35a9cc7d984f34
+      internalID: -1793115459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_62
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 122
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6404470b23f7c114ebcf0382849b5091
+      internalID: -68615486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_63
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 122
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ff44e203b2148248b0f66064e65425c
+      internalID: 1042504792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_64
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 122
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b86044de99fef4e4d8807cf7ce95fe35
+      internalID: -1215691237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_65
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 62
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b367de46ab609d94683784c3bcc943ac
+      internalID: 241731856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_66
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 62
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec757dd62689e9f48bf1147e1a095342
+      internalID: 1396011309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_67
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 62
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0344f083af0810489eaad6c6e4cb053
+      internalID: -1035027639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_68
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 62
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3700d181fd1d0b64aa0f2b0941e1796e
+      internalID: 659055950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_69
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 62
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69992268f11583043bf140ecd8e43840
+      internalID: 287341355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_70
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 62
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 513fe98e9593f4746a6c50bf5ea195de
+      internalID: 556016851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_71
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 62
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3475f068e0a8cee4387b1992398388c0
+      internalID: 1714950477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_72
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 62
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9eaee75ffa5c254f96b2fd5a8f76608
+      internalID: -1104250814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_73
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 62
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2757f3121a5535c4db5541b58f215b56
+      internalID: -2098546222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_74
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 62
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d997c7e13acb0a459b0aeb1daa39b90
+      internalID: 1799593144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_75
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 62
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b9672f8d20f2544ab7b9b0581b41957
+      internalID: -166595258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_76
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 62
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e5886b5e50a3cc4086110af04337b67
+      internalID: -672367356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_77
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 62
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ead4f3d893ffcd14fa64f150207f6ef7
+      internalID: 2139768990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_78
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 846852504ae026b4e80bea4959be9859
+      internalID: -1275294849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_79
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 2
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28a9cf83565afc448a46e75e6babd77b
+      internalID: -306766295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_80
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 2
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b1f216418b8e9e468137c65a2923481
+      internalID: 1100193088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_81
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 2
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e445f2e78562e1438a3a1a1e5f087d6
+      internalID: -215299526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_82
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 2
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 174297673d990e6419e3820e4a9ea15f
+      internalID: -1670265857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_83
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 2
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56b8a1f1c13bbeb48bddbb621c3821ea
+      internalID: 143161964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_84
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 2
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 304ed7fc2ad79ec4b873d54dac59e86e
+      internalID: -599453688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_85
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 2
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef21b9212985b8c4b969ef0fe7c1527f
+      internalID: 1817064589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_86
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 2
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 008c66477fc2b094c8f0625315cfeac4
+      internalID: -26304246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_87
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 2
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb99c9b30d1a6ab4e97e9b5dd7989912
+      internalID: -1432015203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_88
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 2
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31e08933984f5324c8575007da43f891
+      internalID: 778687951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_89
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 2
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f2e9e4d947e04c48b56f62b2d60952c
+      internalID: 1433916840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel-letters-7-8x14-preview_90
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 2
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 860e8012d321fe640a9927310c60c262
+      internalID: -2074020899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 75484616f39a2b146aa255f13f4e9084
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pixel-letters-7-8x14-preview_0: -4474278572059040451
+      pixel-letters-7-8x14-preview_1: -42699658
+      pixel-letters-7-8x14-preview_10: -2031370619
+      pixel-letters-7-8x14-preview_11: -376515199
+      pixel-letters-7-8x14-preview_12: -735448985
+      pixel-letters-7-8x14-preview_13: 12660932
+      pixel-letters-7-8x14-preview_14: 1909493836
+      pixel-letters-7-8x14-preview_15: -1027866185
+      pixel-letters-7-8x14-preview_16: 1928732664
+      pixel-letters-7-8x14-preview_17: 888743470
+      pixel-letters-7-8x14-preview_18: 774740885
+      pixel-letters-7-8x14-preview_19: -1173904004
+      pixel-letters-7-8x14-preview_2: -630072324
+      pixel-letters-7-8x14-preview_20: 1582395644
+      pixel-letters-7-8x14-preview_21: -376092620
+      pixel-letters-7-8x14-preview_22: -2089650199
+      pixel-letters-7-8x14-preview_23: -981415800
+      pixel-letters-7-8x14-preview_24: -1447221267
+      pixel-letters-7-8x14-preview_25: -393453137
+      pixel-letters-7-8x14-preview_26: -1773009665
+      pixel-letters-7-8x14-preview_27: 1900266047
+      pixel-letters-7-8x14-preview_28: -359585094
+      pixel-letters-7-8x14-preview_29: 967317250
+      pixel-letters-7-8x14-preview_3: 960501738
+      pixel-letters-7-8x14-preview_30: -1476240781
+      pixel-letters-7-8x14-preview_31: 273207855
+      pixel-letters-7-8x14-preview_32: -1894983194
+      pixel-letters-7-8x14-preview_33: 788706924
+      pixel-letters-7-8x14-preview_34: -172431835
+      pixel-letters-7-8x14-preview_35: -185208543
+      pixel-letters-7-8x14-preview_36: -1462831606
+      pixel-letters-7-8x14-preview_37: -1884870195
+      pixel-letters-7-8x14-preview_38: -1085106840
+      pixel-letters-7-8x14-preview_39: 892727437
+      pixel-letters-7-8x14-preview_4: -557509920
+      pixel-letters-7-8x14-preview_40: -2058384080
+      pixel-letters-7-8x14-preview_41: 870544513
+      pixel-letters-7-8x14-preview_42: -1817762994
+      pixel-letters-7-8x14-preview_43: -390722547
+      pixel-letters-7-8x14-preview_44: -721614657
+      pixel-letters-7-8x14-preview_45: 187630440
+      pixel-letters-7-8x14-preview_46: -2067236930
+      pixel-letters-7-8x14-preview_47: -1450901166
+      pixel-letters-7-8x14-preview_48: -1631411286
+      pixel-letters-7-8x14-preview_49: 1329090258
+      pixel-letters-7-8x14-preview_5: 256705383
+      pixel-letters-7-8x14-preview_50: 339323312
+      pixel-letters-7-8x14-preview_51: 1313241015
+      pixel-letters-7-8x14-preview_52: -786498809
+      pixel-letters-7-8x14-preview_53: 1025306542
+      pixel-letters-7-8x14-preview_54: -1171702824
+      pixel-letters-7-8x14-preview_55: 526378648
+      pixel-letters-7-8x14-preview_56: -1941235107
+      pixel-letters-7-8x14-preview_57: -709661753
+      pixel-letters-7-8x14-preview_58: -2103598219
+      pixel-letters-7-8x14-preview_59: 20905508
+      pixel-letters-7-8x14-preview_6: -945393532
+      pixel-letters-7-8x14-preview_60: 1111848538
+      pixel-letters-7-8x14-preview_61: -1793115459
+      pixel-letters-7-8x14-preview_62: -68615486
+      pixel-letters-7-8x14-preview_63: 1042504792
+      pixel-letters-7-8x14-preview_64: -1215691237
+      pixel-letters-7-8x14-preview_65: 241731856
+      pixel-letters-7-8x14-preview_66: 1396011309
+      pixel-letters-7-8x14-preview_67: -1035027639
+      pixel-letters-7-8x14-preview_68: 659055950
+      pixel-letters-7-8x14-preview_69: 287341355
+      pixel-letters-7-8x14-preview_7: -558755397
+      pixel-letters-7-8x14-preview_70: 556016851
+      pixel-letters-7-8x14-preview_71: 1714950477
+      pixel-letters-7-8x14-preview_72: -1104250814
+      pixel-letters-7-8x14-preview_73: -2098546222
+      pixel-letters-7-8x14-preview_74: 1799593144
+      pixel-letters-7-8x14-preview_75: -166595258
+      pixel-letters-7-8x14-preview_76: -672367356
+      pixel-letters-7-8x14-preview_77: 2139768990
+      pixel-letters-7-8x14-preview_78: -1275294849
+      pixel-letters-7-8x14-preview_79: -306766295
+      pixel-letters-7-8x14-preview_8: 862594579
+      pixel-letters-7-8x14-preview_80: 1100193088
+      pixel-letters-7-8x14-preview_81: -215299526
+      pixel-letters-7-8x14-preview_82: -1670265857
+      pixel-letters-7-8x14-preview_83: 143161964
+      pixel-letters-7-8x14-preview_84: -599453688
+      pixel-letters-7-8x14-preview_85: 1817064589
+      pixel-letters-7-8x14-preview_86: -26304246
+      pixel-letters-7-8x14-preview_87: -1432015203
+      pixel-letters-7-8x14-preview_88: 778687951
+      pixel-letters-7-8x14-preview_89: 1433916840
+      pixel-letters-7-8x14-preview_9: 1655214094
+      pixel-letters-7-8x14-preview_90: -2074020899
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
