@@ -1,13 +1,13 @@
 using UnityEngine;
 using UnityEngine.UI;
-using TMPro; // Add this line to use TextMeshPro
+using TMPro; 
 
 public class FishingMinigame : MonoBehaviour
 {
     [Header("Game Objects")]
-    public GameObject mainGameUI; // Parent of the fishing bars
-    public GameObject resultPopup; // The popup panel
-    public TextMeshProUGUI resultText; // The text on the popup
+    public GameObject mainGameUI;
+    public GameObject resultPopup; 
+    public TextMeshProUGUI resultText; 
 
     [Header("Game Elements")]
     public Slider progressBar;
@@ -20,27 +20,24 @@ public class FishingMinigame : MonoBehaviour
     public float fishSpeed = 150f;
     [Range(0, 1)] public float progressRate = 0.1f;
     [Range(0, 1)] public float progressDecayRate = 0.05f;
-    public float closeDelay = 2f; // How long the popup stays on screen
+    public float closeDelay = 2f; 
 
-    // --- Private variables ---
     private float fishDestination;
     private float fishTimer;
     public float fishMoveInterval = 1.0f;
     private float barPosition;
     private float fishPosition;
 
-// In FishingMinigame.cs
 
     public void StartMinigame()
     {
-    // --- THIS IS THE CRUCIAL PART ---
-    // 1. Explicitly show the main fishing bar.
+    //show the main fishing bar.
         mainGameUI.SetActive(true);
     
-    // 2. Explicitly hide the result popup, just in case.
+    //hide pop up
         resultPopup.SetActive(false);
     
-    // 3. Reset all the game variables.
+    //reset
         progressBar.value = 0.2f;
         barPosition = 0;
         fishPosition = barBackground.rect.width / 2;
@@ -49,7 +46,7 @@ public class FishingMinigame : MonoBehaviour
 
     void Update()
     {
-        // Don't run game logic if the popup is showing
+        //no game logic if popup is showing
         if (resultPopup.activeInHierarchy) return;
 
         MoveFish();
@@ -59,25 +56,22 @@ public class FishingMinigame : MonoBehaviour
 
     private void WinGame()
     {
-        mainGameUI.SetActive(false); // Hide the fishing bar
-        resultPopup.SetActive(true); // Show the popup
-        resultText.text = "You caught a fish!"; // Set win message
+        mainGameUI.SetActive(false); 
+        resultPopup.SetActive(true);
+        resultText.text = "You caught a fish!"; 
         
-        // Close the entire minigame after a delay
         Invoke("CloseMinigame", closeDelay);
     }
 
     private void LoseGame()
     {
-        mainGameUI.SetActive(false); // Hide the fishing bar
-        resultPopup.SetActive(true); // Show the popup
-        resultText.text = "The fish got away..."; // Set lose message
+        mainGameUI.SetActive(false);
+        resultPopup.SetActive(true);
+        resultText.text = "The fish got away...";
 
-        // Close the entire minigame after a delay
         Invoke("CloseMinigame", closeDelay);
     }
 
-    // This function fully closes the minigame window
     private void CloseMinigame()
     {
         gameObject.SetActive(false);
@@ -85,12 +79,10 @@ public class FishingMinigame : MonoBehaviour
     
     public void ForcefullyEndMinigame()
     {
-        // Cancel any pending Invoke calls to prevent errors
         CancelInvoke(); 
         gameObject.SetActive(false);
     }
 
-    // --- The rest of the functions stay the same ---
 
     private void MovePlayerBar()
     {
