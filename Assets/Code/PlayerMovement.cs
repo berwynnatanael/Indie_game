@@ -20,13 +20,10 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
-        // 1. INPUT
         movement.x = Input.GetAxisRaw("Horizontal");
         movement.y = Input.GetAxisRaw("Vertical");
         movement.Normalize();
 
-        // 2. ANIMATION
-        // If the player is moving at all, set isMoving to true. Otherwise, false.
         if (movement.sqrMagnitude > 0)
         {
             animator.SetBool("isMoving", true);
@@ -36,14 +33,11 @@ public class PlayerMovement : MonoBehaviour
             animator.SetBool("isMoving", false);
         }
 
-        // 3. SPRITE FLIPPING
-        // Flip the sprite based on horizontal direction.
-        // The character will keep facing the last direction when moving up or down.
-        if (movement.x > 0) // Moving Right
+        if (movement.x > 0) 
         {
             spriteRenderer.flipX = false;
         }
-        else if (movement.x < 0) // Moving Left
+        else if (movement.x < 0) 
         {
             spriteRenderer.flipX = true;
         }
@@ -51,7 +45,6 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
-        // 4. MOVEMENT
         rb.MovePosition(rb.position + movement * moveSpeed * Time.fixedDeltaTime);
     }
 }
